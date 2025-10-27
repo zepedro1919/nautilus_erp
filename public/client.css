@@ -1,0 +1,13 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 2rem;
+}
+
+h1 {
+    margin-bottom: .5rem;
+}
+
+#greeting {
+    font: 14px/1.4 system-ui, sans-serif;
+    color: #444;
+}

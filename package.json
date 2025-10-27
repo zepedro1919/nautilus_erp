@@ -1,0 +1,16 @@
+{
+  "name": "nautilus_erp",
+  "version": "1.0.0",
+  "main": "",
+  "scripts": {
+    "start": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "pg": "^8.16.3"
+  }
+}
